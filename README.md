@@ -1,6 +1,6 @@
 # Stratirus is hiring: AI Developer / Linux Admin
 
-We're looking for a junior-to-mid AI developer who also runs Linux. Apply by email with your resume and short answers to three questions (see [How to apply](#how-to-apply)). There's also an **optional, unpaid** hands-on challenge if you want to show your skills. Applying doesn't guarantee an interview or a job offer.
+We're looking for a junior-to-mid AI developer who also runs Linux. Apply by email with your resume and short answers to five questions (see [How to apply](#how-to-apply)). There's also an **optional, unpaid** hands-on challenge if you want to show your skills. Applying doesn't guarantee an interview or a job offer.
 
 Stratirus, a Tennetech company, is a small and growing AI and Microsoft 365 consultancy in Franklin, TN. We build AI agents and automation for small and mid-sized businesses, and harden and run the systems underneath: Microsoft 365 tenants, SharePoint, and Linux boxes.
 
@@ -23,11 +23,13 @@ We're hiring directly. No recruiters or agencies, please.
 
 ## How to apply
 
-Email your resume to **[hiring@stratirus.com](mailto:hiring@stratirus.com)** with the subject **"Application: AI Developer / Linux Admin"**, and answer these three questions in the body. A paragraph each is plenty. Specifics, please.
+Email your resume to **[hiring@stratirus.com](mailto:hiring@stratirus.com)** with the subject **"Application: AI Developer / Linux Admin"**, and answer these five questions in the body. A paragraph each is plenty. Specifics, please.
 
 1. Tell us about a time a client, customer, or boss made an unreasonable demand. What was it, why was it unreasonable, and what did you do about it?
 2. Tell us about a time an AI tool confidently gave you a wrong answer and you followed it. What was the problem, how did you realize it was wrong, and what did you learn?
 3. What's something you've built or automated with AI that you still use? What does it do, and what would you change?
+4. Share one or two other AI projects or solutions you've built. What does each one do, who uses it, and what was your part? Include a link or repo if you have one.
+5. Describe your hands-on Microsoft 365 experience beyond being a user: Power Automate flows you've built, or SharePoint sites and lists you've set up or administered. If you don't have any yet, say so.
 
 Also include your US state, work authorization, full- or part-time, contract or hire, availability, and expected rate.
 

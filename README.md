@@ -1,5 +1,7 @@
 # Stratirus is hiring: AI Developer / Linux Admin
 
+> **No longer accepting new candidates.** Thanks to everyone who applied and took on the challenge.
+
 We're looking for a junior-to-mid AI developer who also runs Linux. Apply by email with your resume and short answers to five questions (see [How to apply](#how-to-apply)). There's also an **optional, unpaid** hands-on challenge if you want to show your skills. Applying doesn't guarantee an interview or a job offer.
 
 Stratirus, a Tennetech company, is a small and growing AI and Microsoft 365 consultancy in Franklin, TN. We build AI agents and automation for small and mid-sized businesses, and harden and run the systems underneath: Microsoft 365 tenants, SharePoint, and Linux boxes.
